@@ -59,6 +59,6 @@ The browser opens on the Wordle page. **Close the "How to Play" and "Log in" pop
 
 A small automation experiment · built for fun
 
-<sub>Part of <a href="https://github.com/aryankhanna1409">Aryan Khanna's portfolio</a>: one loop, five pours, from robots to AI systems.</sub>
+<sub>Part of <a href="https://github.com/aryankhanna1409">Aryan Khanna's portfolio</a>: one loop, five stops, from robots to AI systems.</sub>
 
 </div>
